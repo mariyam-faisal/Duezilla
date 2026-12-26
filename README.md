@@ -1,2 +1,3 @@
 # Duezilla
-Student planner for assignments, tests/quizzes, midterms and exams, with due-date warnings. Built with Lovable.
+A planner for students to track assignments, tests/quizzes, midterms and exams. Build with Lovable.
+
